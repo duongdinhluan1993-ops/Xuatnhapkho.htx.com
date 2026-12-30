@@ -1,0 +1,6 @@
+{
+  "name": "HTX Nông nghiệp Bích La — Quản lý Kho, Vay Vật Tư & Công Nợ",
+  "description": "Phần mềm kế toán quản lý kho, xuất nhập tồn, vay phân bón vật tư, tính lãi theo ngày, quản lý giống hỗ trợ, bán lẻ, thu chi và báo cáo cho HTX Nông nghiệp Bích La, Triệu Phong, Quảng Trị.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
